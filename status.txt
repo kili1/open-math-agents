@@ -1,0 +1,40 @@
+20:45:44 budget pace: 22 calls/min, 32 min to reset, slots allowed 16
+20:45:59 budget (App token, limit 15000): core 14412, graphql 9997, queue 0, busy 7/48
+20:45:59 review disk: 57434 MB free, checkout budget 48
+20:45:59 budget pace: 17 calls/min, 32 min to reset, slots allowed 16
+credit retries: 10 attempted, 4 acknowledged, 5/10 batched inputs in this group
+20:46:14 budget (App token, limit 15000): core 14411, graphql 9997, queue 0, busy 7/48
+20:46:14 review disk: 57424 MB free, checkout budget 48
+20:46:14 budget pace: 12 calls/min, 32 min to reset, slots allowed 16
+20:46:17 writer head: use #200040 matched=yes ms=-473
+20:46:29 budget (App token, limit 15000): core 14401, graphql 9996, queue 0, busy 8/48
+20:46:29 review disk: 57441 MB free, checkout budget 48
+20:46:29 budget pace: 21 calls/min, 31 min to reset, slots allowed 16
+20:46:45 budget (App token, limit 15000): core 14392, graphql 9996, queue 0, busy 8/48
+20:46:45 review disk: 57441 MB free, checkout budget 48
+20:46:45 budget pace: 25 calls/min, 31 min to reset, slots allowed 16
+20:46:59 budget (App token, limit 15000): core 14386, graphql 9996, queue 0, busy 8/48
+20:46:59 review disk: 57438 MB free, checkout budget 48
+20:46:59 budget pace: 25 calls/min, 31 min to reset, slots allowed 16
+20:47:04 writer head: use #200049 matched=no ms=3043
+credit retries: 20 attempted, 9 acknowledged, 0/10 batched inputs in this group
+20:47:14 budget (App token, limit 15000): core 14376, graphql 9996, queue 0, busy 11/48
+20:47:14 review disk: 57438 MB free, checkout budget 48
+20:47:14 budget pace: 30 calls/min, 31 min to reset, slots allowed 16
+20:47:29 budget (App token, limit 15000): core 14372, graphql 9996, queue 0, busy 11/48
+20:47:29 review disk: 57438 MB free, checkout budget 48
+20:47:29 budget pace: 25 calls/min, 30 min to reset, slots allowed 16
+20:47:44 budget (App token, limit 15000): core 14363, graphql 9996, queue 0, busy 4/48
+20:47:45 review disk: 57438 MB free, checkout budget 48
+20:47:45 budget pace: 28 calls/min, 30 min to reset, slots allowed 16
+20:47:59 budget (App token, limit 15000): core 14351, graphql 9996, queue 0, busy 2/48
+20:47:59 review disk: 57438 MB free, checkout budget 48
+20:47:59 budget pace: 34 calls/min, 30 min to reset, slots allowed 16
+20:48:14 budget (App token, limit 15000): core 14346, graphql 9996, queue 0, busy 2/48
+20:48:14 review disk: 57438 MB free, checkout budget 48
+20:48:14 budget pace: 29 calls/min, 30 min to reset, slots allowed 16
+20:48:30 budget (App token, limit 15000): core 14339, graphql 9996, queue 0, busy 2/48
+20:48:30 review disk: 57438 MB free, checkout budget 48
+20:48:30 budget pace: 28 calls/min, 29 min to reset, slots allowed 16
+credit retries: 30 attempted, 14 acknowledged, 0/10 batched inputs in this group
+20:48:40 credit retry pass: 12940 waiting, 30 attempted: ok=14 step_not_registered_yet=10 github_unavailable=2 no_answer=2 final=1 step_check_unavailable=1
